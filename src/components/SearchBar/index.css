@@ -1,0 +1,28 @@
+.search-container {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .search-input {
+    font-size: 13px;
+    padding: 9px 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .search-input {
+    font-size: 12px;
+    padding: 8px 9px;
+  }
+}

@@ -1,0 +1,29 @@
+.sort-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.sort-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #444;
+}
+
+.sort-button {
+  padding: 6px 12px;
+  font-size: 13px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  .sort-button {
+    font-size: 12px;
+    padding: 5px 10px;
+  }
+}
